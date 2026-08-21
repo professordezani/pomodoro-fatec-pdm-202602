@@ -24,8 +24,8 @@ class ContadorApp extends StatelessWidget {
                 Text("00\n05", 
                     style : TextStyle(
                         color : color,
-                        fontSize: 256,
-                        
+                        fontSize: 180,
+
                         )
                 ),
                 Row(
