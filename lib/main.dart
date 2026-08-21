@@ -26,6 +26,7 @@ class ContadorApp extends StatelessWidget {
                         color : color,
                         fontSize: 180,
                         height: 0.85,
+                        fontWeight: FontWeight.w200,
 
                         )
                 ),
