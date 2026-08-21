@@ -20,7 +20,7 @@ class ContadorApp extends StatelessWidget {
                         ]
                     )
                 ),
-                Text("00\n05"),
+                Text("00\n05", style : TextStyle(color: color)),
                 Row(
                     children: [
                         Container(
