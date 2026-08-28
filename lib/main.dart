@@ -38,7 +38,7 @@ class ContadorApp extends StatelessWidget {
                 ),
                 Row(
                   mainAxisSize: MainAxisSize.min,
-                  spacing: 16,
+                  spacing: 4,
                     children: [
                         Container(
                             width: 80,
