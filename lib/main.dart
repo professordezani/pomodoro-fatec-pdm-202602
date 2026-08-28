@@ -8,7 +8,7 @@ void main() {
 
 class ContadorApp extends StatelessWidget {
     // Atributos
-    Color color = Colors.green[800]!;
+    Map<String, dynamic> theme = greenTheme;
     
     
     Widget build(BuildContext context){
