@@ -18,8 +18,9 @@ class ContadorApp extends StatelessWidget {
             
               children: [
                 Container(
-                    decoration: BoxDecoration(),
-                    color: Color.fromRGBO(77,218,110,0.15),
+                    decoration: BoxDecoration(
+                        color: Color.fromRGBO(77,218,110,0.15),
+                    ),
                     child: Row(
                         spacing: 4,
                         mainAxisSize: MainAxisSize.min,
