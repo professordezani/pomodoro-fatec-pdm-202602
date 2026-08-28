@@ -16,6 +16,7 @@ class ContadorApp extends StatelessWidget {
               children: [
                 Container(
                     child: Row(
+                        mainAxisSize: MainAxisSize.min,
                         children: [
                           Icon(Icons.coffee_outlined),
                           Text("Short Break")
