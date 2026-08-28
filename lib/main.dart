@@ -21,6 +21,7 @@ class ContadorApp extends StatelessWidget {
                     padding: EdgeInsets.fromLTRB(8, 6, 8, 6),
                     decoration: BoxDecoration(
                         color: Color.fromRGBO(77,218,110,0.15),
+                        borderRadius: BorderRadius.circular(25),
                     ),
                     child: Row(
                         spacing: 4,
