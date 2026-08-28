@@ -7,12 +7,12 @@ void main() {
 class ContadorApp extends StatelessWidget {
     // Atributos
     Color color = Colors.green[800]!;
-    Color shortBreakColor = Colors.green;
+    Color shortBreakColor =
     
     Widget build(BuildContext context){
         return new MaterialApp(
           home : new Material(
-            color: shortBreakColor[50]!,
+            color: Colors.green[50]!,
             child: new Column(
               spacing: 32,
               mainAxisAlignment: MainAxisAlignment.center,
