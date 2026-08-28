@@ -15,6 +15,7 @@ class ContadorApp extends StatelessWidget {
               spacing: 32,
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.center,
+            
               children: [
                 Container(
                     child: Row(
@@ -37,6 +38,7 @@ class ContadorApp extends StatelessWidget {
                 ),
                 Row(
                   mainAxisSize: MainAxisSize.min,
+                  spacing: 16,
                     children: [
                         Container(
                             child: 
