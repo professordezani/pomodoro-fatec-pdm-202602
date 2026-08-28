@@ -43,20 +43,20 @@ class ContadorApp extends StatelessWidget {
                         Container(
                             width: 80,
                             height: 80,
-                            child: 
-                                Icon(Icons.forward_10_outlined)
+                            child: Icon(Icons.forward_10_outlined),
+                            color: Color.fromRGBO(77,218,110,0.15),
                         ),
                         Container(
                             width: 102,
                             height: 96,
-                            child:
-                                Icon(Icons.play_arrow)
+                            child: Icon(Icons.play_arrow)
+                            color: Color.fromRGBO(77,218,110,0.62),
                         ),
                         Container(
                             width: 80,
                             height: 80,
-                            child:
-                                Icon(Icons.fast_forward)
+                            child: Icon(Icons.fast_forward)
+                            color: Color.fromRGBO(77,218,110,0.15),
                         )
                     ]
                 )
