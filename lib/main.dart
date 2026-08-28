@@ -12,6 +12,7 @@ class ContadorApp extends StatelessWidget {
         return new MaterialApp(
           home : new Material(
             child: new Column(
+              spacing: 32,
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
