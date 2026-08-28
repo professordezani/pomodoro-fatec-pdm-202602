@@ -14,7 +14,7 @@ class ContadorApp extends StatelessWidget {
     Widget build(BuildContext context){
         return new MaterialApp(
           home : new Material(
-            color: Colors.green[50]!,
+            color: theme["backgroundColor"],
             child: new Column(
               spacing: 32,
               mainAxisAlignment: MainAxisAlignment.center,
