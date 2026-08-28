@@ -6,7 +6,7 @@ void main() {
 
 class ContadorApp extends StatelessWidget {
     // Atributos
-    Color color = Colors.green[900]!;
+    Color color = Colors.green[800]!;
     
     Widget build(BuildContext context){
         return new MaterialApp(
