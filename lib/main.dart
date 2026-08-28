@@ -39,7 +39,7 @@ class ContadorApp extends StatelessWidget {
                 ),
                 Text("00\n05", 
                     style : TextStyle(
-                        color : color,
+                        color : theme["color"],
                         fontSize: 180,
                         height: 0.85,
                         fontWeight: FontWeight.w200,
