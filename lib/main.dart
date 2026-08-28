@@ -46,11 +46,13 @@ class ContadorApp extends StatelessWidget {
                   spacing: 4,
                     children: [
                         Container(
-                            borderRadius: BorderRadius.circular(32),
+                            decoration: BoxDecoration(
+                                color: Color.fromRGBO(77,218,110,0.15),
+                                borderRadius: BorderRadius.circular(32),
+                            ),
                             width: 80,
                             height: 80,
                             child: Icon(Icons.forward_10_outlined),
-                            color: Color.fromRGBO(77,218,110,0.15),
                         ),
                         Container(
                             width: 102,
