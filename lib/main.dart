@@ -26,7 +26,7 @@ class ContadorApp extends StatelessWidget {
                     decoration: BoxDecoration(
                         color: theme["lightButton"],
                         borderRadius: BorderRadius.circular(25),
-                        border: Border.all(width: 1, color: Colors.green[900]!),
+                        border: Border.all(width: 1, color: theme["color"]),
                     ),
                     child: Row(
                         spacing: 4,
@@ -52,7 +52,7 @@ class ContadorApp extends StatelessWidget {
                     children: [
                         Container(
                             decoration: BoxDecoration(
-                                color: Color.fromRGBO(77,218,110,0.15),
+                                color: theme["lightButton"],
                                 borderRadius: BorderRadius.circular(25),
                             ),
                             width: 80,
@@ -61,7 +61,7 @@ class ContadorApp extends StatelessWidget {
                         ),
                         Container(
                             decoration: BoxDecoration(              
-                                color: Color.fromRGBO(77,218,110,0.62),
+                                color: theme["darkButton"],
                                 borderRadius: BorderRadius.circular(25),
                             ),
                             width: 102,
@@ -70,7 +70,7 @@ class ContadorApp extends StatelessWidget {
                         ),
                         Container(
                             decoration: BoxDecoration(              
-                                color: Color.fromRGBO(77,218,110,0.15),
+                                color: theme["lightButton"],
                                 borderRadius: BorderRadius.circular(25),
                             ),
                             width: 80,
