@@ -41,14 +41,20 @@ class ContadorApp extends StatelessWidget {
                   spacing: 16,
                     children: [
                         Container(
+                            width: 80,
+                            height: 80,
                             child: 
                                 Icon(Icons.forward_10_outlined)
                         ),
                         Container(
+                            width: 102,
+                            height: 96,
                             child:
                                 Icon(Icons.play_arrow)
                         ),
                         Container(
+                            width: 80,
+                            height: 80,
                             child:
                                 Icon(Icons.fast_forward)
                         )
