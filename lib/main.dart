@@ -24,6 +24,7 @@ class ContadorApp extends StatelessWidget {
                         children: [
                           Icon(Icons.coffee_outlined, size: 14),
                           Text("Short Break")
+                            color: Color.fromRGBO(77,218,110,0.15),
                         ]
                     )
                 ),
