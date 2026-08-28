@@ -22,7 +22,7 @@ class ContadorApp extends StatelessWidget {
                     decoration: BoxDecoration(
                         color: Color.fromRGBO(77,218,110,0.15),
                         borderRadius: BorderRadius.circular(25),
-                        border: Border.all(width: 2,color: Colors.green[900]!),
+                        border: Border.all(width: 1, color: Colors.green[900]!),
                     ),
                     child: Row(
                         spacing: 4,
