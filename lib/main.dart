@@ -18,13 +18,13 @@ class ContadorApp extends StatelessWidget {
             
               children: [
                 Container(
+                    color: Color.fromRGBO(77,218,110,0.15),
                     child: Row(
                         spacing: 4,
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           Icon(Icons.coffee_outlined, size: 14),
                           Text("Short Break")
-                            color: Color.fromRGBO(77,218,110,0.15),
                         ]
                     )
                 ),
