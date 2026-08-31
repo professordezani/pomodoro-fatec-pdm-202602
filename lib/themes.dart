@@ -6,3 +6,11 @@ Map<String, dynamic> greenTheme = {
   "lightButton": Color.fromRGBO(77,218,110,0.15),
   "darkButton": Color.fromRGBO(77,218,110,0.62),
 };
+
+Map<String, dynamic> redTheme = {
+  "backgroundColor": Colors.red[50]!,
+  "color": Colors.red[900]!,
+  "lightButton": Color.fromRGBO(255,76,76,0.15),
+  "darkButton": Color.fromRGBO(255,76,76,0.71),
+};
+
