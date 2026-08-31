@@ -1,0 +1,13 @@
+project.json
+attempts.csv
+changelog.json
+sessions.csv
+drawn.json
+quiz.csv
+.dart_tool/
+build/
+.pub-cache/
+bin/
+obj/
+.vs/
+node_modules/
